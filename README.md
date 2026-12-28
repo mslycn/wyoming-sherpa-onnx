@@ -281,6 +281,10 @@ https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models
 
 https://k2-fsa.github.io/sherpa/onnx/sense-voice/index.html
 
+Qwen Audio Model repositories
+
+https://github.com/QwenAudio/SenseVoice
+
 - download sherpa-onnx » VAD » silero-vad model
 
 https://k2-fsa.github.io/sherpa/onnx/vad/silero-vad.html#download-models-files
